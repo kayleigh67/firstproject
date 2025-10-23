@@ -1,0 +1,7 @@
+<html>
+
+<img src=”  link” />
+
+<img src =  ” link is here.jpg” alt=”image of Chichen Itza” />
+
+</html>
